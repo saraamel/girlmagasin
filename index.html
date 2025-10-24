@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Magasin – Forside</title>
+  <meta name="description" content="Et moderne nettmagasin med mote, beauty, karriere og fellesskap." />
+  <link rel="preconnect" href="/" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Hopp til innhold</a>
+
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <div class="brand">
+        <a class="logo" href="index.html" aria-label="Gå til forsiden">The Maven Collective</a>
+      </div>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <button id="nav-toggle" class="nav-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Åpne meny">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <ul id="primary-menu" class="menu" data-collapsible="true">
+          <li><a href="index.html" aria-current="page">Forside</a></li>
+          <li><a href="mote.html">Mote</a></li>
+          <li><a href="beauty.html">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero fade-in" aria-label="Hovedsak">
+      <div class="wrap grid grid-2">
+        <div class="hero-copy">
+          <p class="eyebrow">Trendrapport</p>
+          <h1>Vårens futuristiske chic</h1>
+          <p>Glem reglene, elsk looken: Møt sesongens hotteste vibe der dristige linjer og skulpturelle silhuetter krasjer med de mykeste teksturene. Tenk: Skreddersøm møter cashmere, alt i en moderne palett du må ha i garderoben din.</p>
+          <p>Dette er ditt øyeblikk for å skinne. La oss guide deg.</p>
+          <p class="hero-actions">
+            <a class="btn" href="mote.html">Utforsk mote</a>
+            <a class="btn btn-ghost" href="#nytt">Se siste</a>
+          </p>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/img/futuristic-chic.jpg" alt="Plassholderbilde: modell i futuristisk antrekk" width="960" height="720" loading="eager" />
+          <figcaption class="visually-hidden">Redaksjonell bildetekst (dummy).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Nytt -->
+    <section id="nytt" class="section fade-in" aria-labelledby="nytt-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="nytt-title">Siste artikler</h2>
+          <a class="link" href="mote.html">Se alle i Mote</a>
+        </div>
+
+        <div class="grid grid-3 cards">
+          <!-- Article card 1 -->
+          <article class="card observe" data-article-id="a-001">
+            <a class="card-media" href="mote.html">
+              <img src="assets/img/strucktured-model.jpg" alt="Plassholder: nærbilde av tekstil" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Mote</p>
+              <h3><a href="mote.html">Silhuett: skulpturelle linjer</a></h3>
+              <p>Glem de overdådige volangene og den overpyntede estetikken. Motehuset har talt: Sesongens mest chic uttrykk handler om form og funksjon, inspirert av modernismens arkitektoniske eleganse.</p>
+              <p>Nå handler det om skulpturelle linjer som ikke bare kler kroppen, men som faktisk former luften rundt deg. Tenk deg en silhuett som er ren, bevisst og bygget for å vare – en flytende kombinasjon av minimalisme og major statement.</p>
+              <p>Denne nye tilnærmingen er arkitektonisk i sin presisjon, men overraskende leken. Plaggene er ikke stive; de er drevet av bevegelse, designet for den moderne kvinnen som er i stadig flow.</p>
+              <p>Hemmeligheten? Å mestre den skarpe minimalismen, men gi den et løft med en statement-detalj akkurat der det teller. En overdimensjonert skulder, en grafisk utskjæring ved midjen, eller en uventet tekstur. Dette er klær som hvisker selvtillit, de roper ikke.</p>
+              <p>Resultatet er en look som er klassisk i sin renhet, men garantert aldri kjedelig. Dette er din uniform for å eie ethvert rom du går inn i.</p>
+              <div class="meta">
+                <time datetime="2025-04-14">14. april 2025</time>
+              </div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="a-001" aria-pressed="false" aria-label="Lik artikkel">❤ <span class="like-count" data-like-count="a-001">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="a-001" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="a-001">
+                  <label>
+                    <span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea name="comment" rows="3" placeholder="Skriv en hyggelig kommentar…" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <!-- Article card 2 -->
+          <article class="card observe" data-article-id="a-002">
+            <a class="card-media" href="beauty.html">
+              <img src="assets/img/sideprofile-scincare-modell.jpg" alt="Plassholder: nærbilde av glødende hud" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Beauty</p>
+              <h3><a href="beauty.html">Hud: lysreflekterende lag</a></h3>
+              <p>Det handler ikke lenger om full dekkevne, men om lysreflekterende lag. Bli kjent med de vitale stegene for å bygge en bunnsolid hudbarriere som beskytter gløden din. Enten du går for en myk, naturlig glow på dagen eller en forførende, fuktet finish på kvelden – vi viser deg hvordan.</p>
+              <p>Din beste hud er bare noen lag unna. Glem tunge kremer – skincare anno 2025 handler om å bygge fuktighet og styrke barrieren.</p>
+              <p>The Maven Collective Layering Guide (Morgen):</p>
+              <p>1. Rens: Start med en mild, fuktighetsgivende rens.</p>
+              <p>2. Essens: Klapp inn en nærende essens for å forberede huden.</p>
+              <p>3. Serum: Påfør et antioksidant- eller fuktighetsserum.</p>
+              <p>4. SPF: Avslutt med en lett, lysreflekterende SPF som gir glow. </p>
+              <p>Resultatet? En myk, sterk hud med glød fra innsiden.</p>
+              <div class="meta">
+                <time datetime="2025-04-12">12. april 2025</time>
+              </div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="a-002" aria-pressed="false" aria-label="Lik artikkel">❤ <span class="like-count" data-like-count="a-002">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="a-002" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="a-002">
+                  <label>
+                    <span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea name="comment" rows="3" placeholder="Del dine tips…" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <!-- Article card 3 -->
+          <article class="card observe" data-article-id="a-003">
+            <a class="card-media" href="fellesskap.html">
+              <img src="assets/img/Buisness-modell.jpg" alt="Plassholder: venner som ler i bylandskap" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Fellesskap</p>
+              <h3><a href="fellesskap.html">Karriere & nettverk</a></h3>
+              <p>Å bygge en karriere i dagens landskap er intet mindre enn et kunststykke. Det handler ikke lenger bare om kompetansen som står på CV-en din, men om den usynlige energien du tar med deg inn i rommet. Sann suksess ligger i den urokkelige tryggheten du utstråler.</p>
+              <p>Før du sender en e-post eller går inn i et møte, må du ha ditt fundament på plass: Sett krystallklare mål. Vit nøyaktig hva du vil oppnå – enten det er en forfremmelse, et nytt prosjekt, eller å utvide nettverket ditt – og øv deg på å kommunisere det uten å nøle.</p>
+              <p>For å eie møterommet – digitalt eller fysisk – må du dyrke det vi kaller elegante vaner. Dette er mikro-justeringene som bygger din autoritet. Det kan være så enkelt som å alltid være overforberedt på dagsordenen, mestre kunsten å si "nei" med stil når noe ikke tjener målene dine, eller perfeksjonere din power dressing for å matche din mentale skarphet.</p>
+              <p>Disse små, bevisste valgene er avgjørende. De bygger selvtillit fra innsiden og ut, og de gjør deg uunnværlig i nettverket ditt.</p>
+              <p>Din karriere starter ikke i en innboks, den starter med deg. Vis at du er klar.</p>
+              <div class="meta">
+                <time datetime="2025-04-10">10. april 2025</time>
+              </div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="a-003" aria-pressed="false" aria-label="Lik artikkel">❤ <span class="like-count" data-like-count="a-003">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="a-003" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="a-003">
+                  <label>
+                    <span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea name="comment" rows="3" placeholder="Legg igjen et tips…" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Karriere -->
+    <section class="section alt fade-in" aria-labelledby="karriere-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="karriere-title">Karriere & liv</h2>
+          <a class="link" href="fellesskap.html">Se flere tips</a>
+        </div>
+
+        <div class="grid grid-2 feature">
+          <article class="feature-item observe" data-article-id="a-004">
+            <div class="feature-media">
+              <img src="assets/img/briller-modell.jpg" alt="Plassholder: elegant kontorplass med laptop" width="720" height="540" loading="lazy" />
+            </div>
+            <div class="feature-body">
+              <p class="eyebrow">Karriere</p>
+              <h3>Smarte vaner for fokus</h3>
+              <p>FOKUS MESTRING: Eier du dagen din? Nøkkelen ligger i mikrorutiner og kompromissløs kalenderdisiplin. Lær å balansere ambisjonene dine for varig suksess.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="a-004" aria-pressed="false">❤ <span class="like-count" data-like-count="a-004">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="a-004" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="a-004">
+                  <label>
+                    <span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea name="comment" rows="3" placeholder="Hva funker for deg?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="feature-item observe" data-article-id="a-005">
+            <div class="feature-media">
+              <img src="assets/img/Sminkebase-modell.jpg" alt="Plassholder: kaffekopp og notatbok" width="720" height="540" loading="lazy" />
+            </div>
+            <div class="feature-body">
+              <p class="eyebrow">Liv</p>
+              <h3>Morgenrutiner som varer</h3>
+              <p>MORGEN MUSTS: Søvn er din viktigste beauty hack. Balanser hormonene, sett realistiske forventninger, og bygg en rutine som faktisk varer. Finn din slow start.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="a-005" aria-pressed="false">❤ <span class="like-count" data-like-count="a-005">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="a-005" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="a-005">
+                  <label>
+                    <span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea name="comment" rows="3" placeholder="Dine beste rutiner?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nyhetsbrev (placeholder) -->
+    <section class="section fade-in" aria-labelledby="nyhetsbrev-title">
+      <div class="wrap grid grid-2 newsletter">
+        <div>
+          <h2 id="nyhetsbrev-title">Bli medlem av magasinet</h2>
+          <p>JOIN THE CLUB: Vil du være en Maven? Meld deg på for vårt eksklusive nyhetsbrev, invitasjoner og redaksjonelle høydepunkter. Inngang til kretsen din er her.</p>
+          <form class="inline-form" action="#" method="post" aria-label="Meld deg på nyhetsbrev">
+            <label>
+              <span class="visually-hidden">E-post</span>
+              <input type="email" name="email" placeholder="din@epost.no" required inputmode="email" autocomplete="email" />
+            </label>
+            <button class="btn" type="submit">Meld meg på</button>
+          </form>
+        </div>
+        <figure class="newsletter-media">
+          <img src="assets/img/model-offduty.jpg" alt="Plassholder: magasiner på bord" width="640" height="480" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">The Maven Collective</a>
+        <p>The Maven Collective er destinasjonen for den moderne kvinnen. Vi gir deg nøkkelen til å skinne i mote, karriere, velvære og livsstil. Chic, ambisiøst, kollektivt.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Bunnmeny">
+        <ul class="footer-menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="mote.html">Mote</a></li>
+          <li><a href="beauty.html">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social" aria-label="Sosiale medier">
+        <ul class="social-list">
+          <li>
+            <a class="social-link" href="#" aria-label="Instagram (åpner i ny fane)" target="_blank" rel="noopener">
+              <!-- Instagram SVG -->
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 .001 10.001A5 5 0 0 0 12 7zm7-1.5a1.5 1.5 0 1 0 0 3.001 1.5 1.5 0 0 0 0-3zM12 9a3 3 0 1 1-.001 6.001A3 3 0 0 1 12 9z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="TikTok (åpner i ny fane)" target="_blank" rel="noopener">
+              <!-- TikTok SVG -->
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M14 3c1 2 2 3 4 3V9c-1 0-3-.6-4-1.6V15a6 6 0 1 1-6-6h1v3h-1a3 3 0 1 0 3 3V3h3z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="X/Twitter (åpner i ny fane)" target="_blank" rel="noopener">
+              <!-- X SVG -->
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M3 3h5l4 6 5-6h4l-7 8 7 10h-5l-5-7-6 7H2l8-9L3 3z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="YouTube (åpner i ny fane)" target="_blank" rel="noopener">
+              <!-- YouTube SVG -->
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M23 8s0-3-3-3H4C1 5 1 8 1 8v8s0 3 3 3h16c3 0 3-3 3-3V8zM10 9l6 3-6 3V9z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <p class="fineprint">© <span id="year"></span> Magasin. Alle rettigheter forbeholdt.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

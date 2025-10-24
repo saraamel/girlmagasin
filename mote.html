@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Magasin – Mote</title>
+  <meta name="description" content="Mote: trender, styling, streetstyle og redaksjonelle looks. Plassholderinnhold som byttes senere." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Hopp til innhold</a>
+
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <div class="brand">
+        <a class="logo" href="index.html" aria-label="Gå til forsiden">The Maven Collective</a>
+      </div>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <button id="nav-toggle" class="nav-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Åpne meny">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <ul id="primary-menu" class="menu" data-collapsible="true">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="mote.html" aria-current="page">Mote</a></li>
+          <li><a href="beauty.html">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero fade-in" aria-label="Mote – hovedseksjon">
+      <div class="wrap grid grid-2">
+        <div class="hero-copy">
+          <p class="eyebrow">Mote</p>
+          <h1>Trender nå: futuristisk eleganse</h1>
+          <p>Gå fremover: Sesongen krever en krysning mellom fremtid og finesse. Møt skarpere snitt, flytende, tekniske teksturer, og en kjølig, minimalistisk palett dominert av krom, koksgrått og rene hvite toner. Dette er clean, dristig og uanstrengt sofistikert.</p>
+          <p class="hero-actions">
+            <a class="btn" href="#trender">Se trendene</a>
+            <a class="btn btn-ghost" href="#lookbook">Utforsk lookbook</a>
+          </p>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/img/architecture-outfit.jpg" alt="Plassholder: modell i lang, skulpturell kåpe" width="960" height="720" />
+          <figcaption class="visually-hidden">Redaksjonell bildetekst (dummy).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Brødsmulesti -->
+    <nav class="wrap" aria-label="Brødsmulesti">
+      <ol style="list-style:none;display:flex;gap:.5rem;padding:0;margin:0 0 1rem;">
+        <li><a href="index.html">Forside</a></li>
+        <li aria-hidden="true">/</li>
+        <li><span aria-current="page">Mote</span></li>
+      </ol>
+    </nav>
+
+    <!-- Trender -->
+    <section id="trender" class="section fade-in" aria-labelledby="trend-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="trend-title">Sesongens trender</h2>
+          <a class="link" href="#runway">Se runway</a>
+        </div>
+
+        <div class="grid grid-3 cards">
+          <!-- Trend 1 -->
+          <article class="card observe" data-article-id="f-001">
+            <a class="card-media" href="#">
+              <img src="assets/img/futuristic-chic.jpg" alt="Plassholder: detalj av metallisk stoff" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Trend</p>
+              <h3><a href="#">Metallisk minimalisme</a></h3>
+              <p>Trenden har skiftet fra glitrende maksimalisme til en fokusert, kjølig eleganse. Nå handler det om metallisk minimalisme – en stil som tar i bruk rene linjer, skarpe snitt og blanke overflater for å skape en look som er både futuristisk og tidløs. Tenk deg klesplagg der selve materialet, ofte i subtile nyanser av krom, polert sølv eller dempet gull, blir det eneste fokuset. Effekten er en uanstrengt sofistikasjon der fraværet av pynt er selve definisjonen av luksus. Dette er power dressing for det 21. århundre: Diskré, men umulig å overse.</p>
+              <p>For å mestre denne estetikken, er nøkkelen balanse. Velg ett plagg eller tilbehør med en blank overflate – kanskje en metallisk plisséskjørt, en stram sølv-veske, eller et par skulpturelle øredobber. Kombiner dette med matte teksturer og nøytrale farger for å la metallet virkelig skinne. De rene linjene sikrer at du unngår diskotekkuler-følelsen, og gir i stedet en arkitektonisk, chic finish. Metallisk minimalisme er ikke en farge, det er en holdning.</p>
+              <div class="meta"><time datetime="2025-03-20">20. mars 2025</time></div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="f-001" aria-pressed="false">❤ <span class="like-count" data-like-count="f-001">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="f-001" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="f-001">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Hva synes du?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <!-- Trend 2 -->
+          <article class="card observe" data-article-id="f-002">
+            <a class="card-media" href="#">
+              <img src="assets/img/outfit-details.jpg" alt="Plassholder: monokromt antrekk i kremtoner" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Trend</p>
+              <h3><a href="#">Monokrom krem</a></h3>
+              <p>Mens metallisk minimalisme snakker til det futuristiske, er monokrom krem den ultimate luksusen – en stil som hvisker om ro, komfort og uanstrengt rikdom. Denne trenden handler om å bygge en helhetlig look ved å lag-på-lag variere toner innenfor den mykeste nøytrale paletten: tenk elfenben, beige, kamel, og alle de varme hvite nyansene. Dette er en teknikk som gir dybde uten bruk av farger, og skaper en visuell tekstur som er både sofistikert og umiddelbart appellerende. Hemmeligheten ligger i å la hver nyanse spille mot den neste, der materialene – fra strikket kasjmir til flytende silke – skaper en levende, dynamisk silhuett.</p>
+              <p>For å lykkes med den monokrome krem-estetikken, er fokus på tekstur essensielt. Kombiner en tykk, ribbestrikket genser med en tynn, silkemyk satengskjørt, eller en matt ullkåpe over glatte, hvite denim. Dette forhindrer at looken blir flat og gir i stedet et dypt, rikt uttrykk. Stilen utstråler en "quiet luxury" som krever minimal innsats, men maksimerer inntrykket. Den monokrome krem-looken er ikke bare en trend; den er en moderne klassiker som garanterer at du ser polert, elegant og utrolig chic ut, uansett anledning.</p>
+              <div class="meta"><time datetime="2025-03-12">12. mars 2025</time></div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="f-002" aria-pressed="false">❤ <span class="like-count" data-like-count="f-002">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="f-002" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="f-002">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Dine tanker?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <!-- Trend 3 -->
+          <article class="card observe" data-article-id="f-003">
+            <a class="card-media" href="#">
+              <img src="assets/img/evning.jpg" alt="Plassholder: strukturerte skuldre på blazer" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Trend</p>
+              <h3><a href="#">Skulpturelle skuldre</a></h3>
+              <p>Skulderen er tilbake, og den er større, dristigere og mer definert enn noensinne. Dette er ikke de overdrevne power shoulders fra 80-tallet; dette er en moderne tolkning hvor estetikken henter inspirasjon fra skulptur og bygningskunst. Trenden handler om arkitektoniske proporsjoner, der snittet er så presist at plagget rammer inn ansiktet og midjen, og skaper en imponerende V-form. Skuldrene får en bevisst, strukturell form – enten de er forsiktig hevet, vinklet eller fremhevet med en spesiell tekstur. Denne formen gir silhuetten en umiddelbar tyngde og autoritet, og gjør selv den enkleste blazer eller kjole til et statement som eier rommet.</p>
+              <p>Nøkkelen til å mestre de skulpturelle skuldrene ligger i balansen: når du fremhever toppen, hold resten av looken stram og minimalistisk. Tenk smale bukser, en elegant blyantskjørt, eller en flytende, men enkel underdel. Materialene er ofte faste og strukturerte, som ull, kraftig bomull eller tekniske blandinger, for å sikre at formen holder seg gjennom dagen. Ved å leke med disse arkitektoniske proporsjonene, skaper du en visuell spenning som er både moderne og tidløs. Dette er mote som fungerer som kunst – en ren linje som gir deg umiddelbar power.</p>
+              <div class="meta"><time datetime="2025-02-28">28. feb. 2025</time></div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="f-003" aria-pressed="false">❤ <span class="like-count" data-like-count="f-003">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="f-003" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="f-003">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Elsker du det eller dropper du?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Runway galleri -->
+    <section id="runway" class="section alt fade-in" aria-labelledby="runway-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="runway-title">Runway & redaksjonelt</h2>
+          <a class="link" href="#lookbook">Til lookbook</a>
+        </div>
+
+        <div class="grid grid-3">
+          <figure class="observe">
+            <img src="assets/img/evning2.jpg" alt="Plassholder: runwaybilde 1, modell i rød kjole" width="800" height="600" loading="lazy" />
+            <figcaption class="visually-hidden">Runwaybilde – plassholder.</figcaption>
+          </figure>
+          <figure class="observe">
+            <img src="assets/img/runway.jpg" alt="Plassholder: runwaybilde 2, modell i sort dress" width="800" height="600" loading="lazy" />
+            <figcaption class="visually-hidden">Runwaybilde – plassholder.</figcaption>
+          </figure>
+          <figure class="observe">
+            <img src="assets/img/futuristic-chic.jpg" alt="Plassholder: runwaybilde 3, metallisk topp" width="800" height="600" loading="lazy" />
+            <figcaption class="visually-hidden">Runwaybilde – plassholder.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lookbook / Outfit-ideer -->
+    <section id="lookbook" class="section fade-in" aria-labelledby="lookbook-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="lookbook-title">Lookbook: antrekk-ideer</h2>
+          <a class="link" href="#editorial">Les feature</a>
+        </div>
+
+        <div class="grid grid-3 cards">
+          <article class="card observe" data-article-id="f-004">
+            <a class="card-media" href="#">
+              <img src="assets/img/trench.jpg" alt="Plassholder: streetstyle med trenchcoat" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Outfit</p>
+              <h3><a href="#">Trench + hvitt</a></h3>
+              <p>Noen ganger er det enkle det mest sofistikerte. Ta frem din klassiske trench og par den med krispe, monokrome hvite lag. Dette er den tidløse formelen som føles frisk og chic uansett vær. Fra kontor til helg – denne komboen leverer stil hele sesongen.</p>
+              <p>Din effortless look er klar.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="f-004" aria-pressed="false">❤ <span class="like-count" data-like-count="f-004">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="f-004" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="f-004">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Hvordan styler du den?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="f-005">
+            <a class="card-media" href="#">
+              <img src="assets/img/denimdenim.jpg" alt="Plassholder: denim-on-denim look" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Outfit</p>
+              <h3><a href="#">Denim på denim: Dobbelt så Chic</a></h3>
+              <p>Glem alt du har hørt. Denim-på-denim er tilbake, men denne gangen handler det om finesse. Mestre looken ved å leke med ton-i-ton-nyanser (tenk lyseblått mot indigo) og et bevisst teksturspill (crisp mot slitt, rått mot mykt).</p>
+              <p>Din nye hverdagsuniform er her.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="f-005" aria-pressed="false">❤ <span class="like-count" data-like-count="f-005">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="f-005" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="f-005">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Din denim-formel?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="f-006">
+            <a class="card-media" href="#">
+              <img src="assets/img/evning3.jpg" alt="Plassholder: kveldsantrekk med glitrende veske" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Outfit</p>
+              <h3><a href="#">Kveldsglans: Effortless Drama</a></h3>
+              <p>Den nye kvelden krever minimal innsats, maksimal effekt. Velg en enkel, stram base – den perfekte dressbuksen eller en minimalistisk kjole. La deretter statement-tilbehøret gjøre jobben: Tenk skulpturelle øredobber, en overdimensjonert clutch, eller krystallbesatte hæler.</p>
+              <p>Ditt lyseste øyeblikk er her.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="f-006" aria-pressed="false">❤ <span class="like-count" data-like-count="f-006">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="f-006" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="f-006">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Hva ville du lagt til?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature artikkel -->
+    <section id="editorial" class="section alt fade-in" aria-labelledby="feature-title">
+      <div class="wrap grid grid-2 feature">
+        <article class="feature-item observe" data-article-id="f-007">
+          <div class="feature-media">
+            <img src="assets/img/outfit-details.jpg" alt="Plassholder: atelier med skisser" width="720" height="540" loading="lazy" />
+          </div>
+          <div class="feature-body">
+            <p class="eyebrow">Feature</p>
+            <h3 id="feature-title">Bak kulissene: form møter funksjon</h3>
+            <p>I The Collective er vi besatt av prosessen. For oss er ikke mote bare det ferdige plagget; det er visjonen som ligger bak hvert søm. Fra de første skissene til valget av de mest innovative materialene, handler det om å finne det perfekte krysset der form ikke bare er vakker, men også funksjonell. Vi tror på klær og produkter som er like intelligente som kvinnene som bruker dem. Dette er historien om hvordan vi bygger fremtidens klassikere.</p>
+            <p>Stay tuned – dypdykket kommer snart.</p>
+            <div class="social">
+              <button class="like-btn" type="button" data-like="f-007" aria-pressed="false">❤ <span class="like-count" data-like-count="f-007">0</span></button>
+            </div>
+            <details class="comments">
+              <summary>Kommentarer</summary>
+              <ul class="comment-list" data-comments="f-007" aria-live="polite" aria-relevant="additions"></ul>
+              <form class="comment-form" data-form="f-007">
+                <label><span class="visually-hidden">Skriv en kommentar</span>
+                  <textarea rows="3" placeholder="Hva likte du med denne saken?" required></textarea>
+                </label>
+                <button class="btn btn-small" type="submit">Publiser</button>
+              </form>
+            </details>
+          </div>
+        </article>
+
+        <aside class="feature-item observe" aria-labelledby="sidebar-title">
+          <div class="feature-body">
+            <p class="eyebrow" id="sidebar-title">Get the look</p>
+            <ul style="margin:0; padding-left:1rem;">
+              <li>Oversized Cashmere-blanding Genser En tykk, myk genser i en kremhvit nyanse. Genseren har en stor, avslappet passform og en diskret rullekrage som gir varme og umiddelbar luksusfølelse.</li>
+
+              <li>Matchende Strikket Miniskjørt Et kort skjørt i samme farge og strikkekvalitet som genseren. Dette skjørtet skaper et enhetlig, monokromt uttrykk som forlenger silhuetten og er komfortabelt.</li>
+
+              <li>Semskede Knee-High Boots Høye støvler i en varm kamelbrun farge med en flat, komfortabel såle. Støvlene har en myk semsket finish som står i fin kontrast til strikken og gir et elegant anker til antrekket.</li>
+
+              <li>Tilbehør: Skulpturell Skulderveske En minimalistisk, strukturert veske i mørk sjokoladebrunt skinn. Vesken har rene linjer og en bred stropp, perfekt for å bære det essensielle og bryte opp de lyse nøytrale tonene.</li>
+            </ul>
+            <p class="muted">Quiet Luxury: Strikk og Semsket Skinn</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Paginering (enkel) -->
+    <nav class="wrap section fade-in" aria-label="Sidenavigasjon">
+      <ul style="list-style:none;display:flex;gap:.5rem;flex-wrap:wrap;padding:0;margin:0;">
+        <li><a class="btn btn-ghost btn-small" href="#main">Til toppen</a></li>
+        <li><a class="btn btn-ghost btn-small" href="beauty.html">Neste: Beauty</a></li>
+        <li><a class="btn btn-ghost btn-small" href="index.html">Til forsiden</a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">The Maven Collective</a>
+        <p>The Maven Collective er destinasjonen for den moderne kvinnen. Vi gir deg nøkkelen til å skinne i mote, karriere, velvære og livsstil. Chic, ambisiøst, kollektivt.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Bunnmeny">
+        <ul class="footer-menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="mote.html" aria-current="page">Mote</a></li>
+          <li><a href="beauty.html">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social" aria-label="Sosiale medier">
+        <ul class="social-list">
+          <li>
+            <a class="social-link" href="#" aria-label="Instagram (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 .001 10.001A5 5 0 0 0 12 7zm7-1.5a1.5 1.5 0 1 0 0 3.001 1.5 1.5 0 0 0 0-3zM12 9a3 3 0 1 1-.001 6.001A3 3 0 0 1 12 9z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="TikTok (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M14 3c1 2 2 3 4 3V9c-1 0-3-.6-4-1.6V15a6 6 0 1 1-6-6h1v3h-1a3 3 0 1 0 3 3V3h3z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="X/Twitter (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M3 3h5l4 6 5-6h4l-7 8 7 10h-5l-5-7-6 7H2l8-9L3 3z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="YouTube (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M23 8s0-3-3-3H4C1 5 1 8 1 8v8s0 3 3 3h16c3 0 3-3 3-3V8zM10 9l6 3-6 3V9z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <p class="fineprint">© <span id="year"></span> Magasin. Alle rettigheter forbeholdt.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

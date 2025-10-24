@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Magasin – Kontakt</title>
+  <meta name="description" content="Kontakt magasinet, send inn artikkelidé eller bli medlem. All tekst er midlertidig/placeholder." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Hopp til innhold</a>
+
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <div class="brand">
+        <a class="logo" href="index.html" aria-label="Gå til forsiden">The Maven Collective</a>
+      </div>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <button id="nav-toggle" class="nav-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Åpne meny">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <ul id="primary-menu" class="menu" data-collapsible="true">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="mote.html">Mote</a></li>
+          <li><a href="beauty.html">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero fade-in" aria-label="Kontakt – hovedseksjon">
+      <div class="wrap grid grid-2">
+        <div class="hero-copy">
+          <p class="eyebrow">Kontakt</p>
+          <h1>KONTAKT OSS: DIN VEI INN</h1>
+          <P>Har du et spørsmål? En banebrytende idé? Eller ønsker du å bidra til The Collective?</P>
+          <p>Bruk de dedikerte skjemaene under for å ta kontakt – enten det gjelder generelle henvendelser, innsending av artikkel eller en skarp idé, eller om du ønsker informasjon om medlemskap.</p>
+          <P>Vi venter på å høre fra deg.</P>
+          <p class="hero-actions">
+            <a class="btn" href="#kontakt-oss">Kontakt oss</a>
+            <a class="btn btn-ghost" href="#send-inn">Send inn artikkel</a>
+          </p>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/img/proffgroup3.jpg" alt="Plassholder: redaksjonelt skrivebord med laptop og notatbok" width="960" height="720" />
+          <figcaption class="visually-hidden">Kontakt hero-bilde</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Brødsmulesti -->
+    <nav class="wrap" aria-label="Brødsmulesti">
+      <ol style="list-style:none;display:flex;gap:.5rem;padding:0;margin:0 0 1rem;">
+        <li><a href="index.html">Forside</a></li>
+        <li aria-hidden="true">/</li>
+        <li><span aria-current="page">Kontakt</span></li>
+      </ol>
+    </nav>
+
+    <!-- Kontakt oss -->
+    <section id="kontakt-oss" class="section fade-in" aria-labelledby="kontakt-title">
+      <div class="wrap grid grid-2 feature">
+        <article class="feature-item observe">
+          <div class="feature-body">
+            <p class="eyebrow">Skjema</p>
+            <h2 id="kontakt-title">Kontakt redaksjonen</h2>
+            <p>Vårt team er her for å hjelpe. Vi behandler henvendelser raskt og effektivt.</p>
+            <p>Send oss en melding om det gjelder generelle spørsmål, ønsker om samarbeid, eller om du har en presseforespørsel.</p>
+            <p>Vi sikrer rask respons og strategisk dialog.</p>
+
+            <form action="#" method="post" class="grid" aria-describedby="kontakt-hint">
+              <p id="kontakt-hint" class="muted">Alle felt merket med * er obligatoriske.</p>
+
+              <label>
+                Navn*
+                <input type="text" name="navn" placeholder="Ditt navn" autocomplete="name" required />
+              </label>
+
+              <label>
+                E-post*
+                <input type="email" name="epost" placeholder="din@epost.no" autocomplete="email" required />
+              </label>
+
+              <label>
+                Emne*
+                <input type="text" name="emne" placeholder="Hva gjelder det?" required />
+              </label>
+
+              <label>
+                Telefon*
+                <input type="tel" name="telefon" inputmode="tel" placeholder="+47 4X XX XX XX" pattern="^\\+?[0-9\\s-]{6,}$" />
+              </label>
+
+              <label class="grid" style="grid-column:1/-1">
+                Melding*
+                <textarea name="melding" rows="5" placeholder="Skriv meldingen din…" required></textarea>
+              </label>
+
+              <!-- Samtykke -->
+              <label style="grid-column:1/-1;display:flex;gap:.5rem;align-items:flex-start;">
+                <input type="checkbox" name="samtykke" required aria-describedby="samtykke-tekst" />
+                <span id="samtykke-tekst">Jeg godtar at denne henvendelsen lagres og behandles for å kunne besvares.</span>
+              </label>
+
+              <!-- Honeypot (skjult) -->
+              <label class="visually-hidden">Ikke fyll ut dette feltet
+                <input type="text" name="company" tabindex="-1" autocomplete="off" />
+              </label>
+
+              <button class="btn" type="submit">Send melding</button>
+              <p role="status" aria-live="polite" class="muted" style="margin:0;">The Maven Collective</p>
+            </form>
+          </div>
+        </article>
+
+        <aside class="feature-item observe" aria-labelledby="kontakt-info-title">
+          <div class="feature-body">
+            <p class="eyebrow" id="kontakt-info-title">Kontaktinfo</p>
+            <ul style="margin:0; padding-left:1rem;">
+              <li>E-post: hei@mavencollective.no</li>
+              <li>Presse: presse@mavencollective.no</li> 
+              <li>Tlf: +47 987 65 432</li>
+              <li>Adresse: The Maven Collective Majorstuveien 1A 0367 Oslo</li>
+            </ul>
+            <details style="margin-top:.75rem;">
+              <summary><strong>Retningslinjer for henvendelser</strong></summary>
+              <p class="muted">Kort og tydelig emnefelt, ingen personopplysninger i meldingen, og ikke-sensitive vedlegg.</p>
+            </details>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Send inn artikkel -->
+    <section id="send-inn" class="section alt fade-in" aria-labelledby="sendinn-title">
+      <div class="wrap grid grid-2 feature">
+        <article class="feature-item observe">
+          <div class="feature-body">
+            <p class="eyebrow">Bidra</p>
+            <h2 id="sendinn-title">Send inn artikkel eller idé</h2>
+            <p>Vi leser alle innsendte bidrag. Ikke send sensitiv info. Bruk vedleggsfeltet for korte utkast.</p>
+
+            <form action="#" method="post" enctype="multipart/form-data" class="grid" aria-describedby="sendinn-hint">
+              <p id="sendinn-hint" class="muted">* obligatorisk. Maks 10 MB per fil</p>
+
+              <label>
+                Navn*
+                <input type="text" name="navn" required />
+              </label>
+
+              <label>
+                E-post*
+                <input type="email" name="epost" required />
+              </label>
+
+              <label>
+                Tittel på bidrag*
+                <input type="text" name="tittel" required />
+              </label>
+
+              <label style="grid-column:1/-1">
+                Kort pitch (1–3 setninger)*
+                <textarea name="pitch" rows="4" required placeholder="Hva handler saken om?"></textarea>
+              </label>
+
+              <label>
+                Kategori*
+                <select name="kategori" required>
+                  <option value="" disabled selected>Velg kategori</option>
+                  <option>Mote</option>
+                  <option>Beauty</option>
+                  <option>Fellesskap</option>
+                  <option>Karriere & liv</option>
+                  <option>Annet</option>
+                </select>
+              </label>
+
+              <label>
+                Vedlegg (valgfritt)
+                <input type="file" name="vedlegg" accept=".pdf,.doc,.docx,.txt,.jpg,.jpeg,.png" />
+              </label>
+
+              <label style="grid-column:1/-1;display:flex;gap:.5rem;align-items:flex-start;">
+                <input type="checkbox" name="rettigheter" required aria-describedby="rettigheter-tekst" />
+                <span id="rettigheter-tekst">Jeg bekrefter at jeg har rettigheter til teksten og eventuelle bilder jeg sender inn.</span>
+              </label>
+
+              <button class="btn" type="submit">Send inn</button>
+              <p role="status" aria-live="polite" class="muted" style="margin:0;"></p>
+            </form>
+          </div>
+        </article>
+
+        <aside class="feature-item observe" aria-labelledby="tips-title">
+          <div class="feature-body">
+            <p class="eyebrow" id="tips-title">Tips før du sender</p>
+            <ul style="margin:0; padding-left:1rem;">
+              <li>Kort og tydelig tittel.</li>
+              <li>En pitch som forklarer verdien for leseren.</li>
+              <li>WCAG-vennlige bilder (alt-tekst, kontrast).</li>
+              <li>Lenker til kilder der det er relevant.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Bli medlem -->
+    <section id="medlem" class="section fade-in" aria-labelledby="medlem-title">
+      <div class="wrap grid grid-2 newsletter">
+        <div class="observe">
+          <h2 id="medlem-title">Bli medlem av magasinet</h2>
+          <p>Sikre deg tilgang! Meld deg på for å motta vårt eksklusive Nyhetsbrev, personlige Invitasjoner til events, og ukens mest Eksklusive Høydepunkter – rett i innboksen.</p>
+
+          <form action="#" method="post" class="inline-form" aria-describedby="medlem-hint">
+            <span id="medlem-hint" class="visually-hidden">E-post kreves for påmelding.</span>
+            <label>
+              <span class="visually-hidden">E-post</span>
+              <input type="email" name="email" placeholder="din@epost.no" required autocomplete="email" />
+            </label>
+            <button class="btn" type="submit">Meld meg på</button>
+          </form>
+
+          <details style="margin-top:.75rem;">
+            <summary><strong>Fordeler</strong></summary>
+            <ul style="margin:0; padding-left:1rem;">
+              <li>Månedlig redaksjonelt sammendrag.</li>
+              <li>Invitasjoner til digitale eventer.</li>
+              <li>Tidlig tilgang til utvalgte saker.</li>
+            </ul>
+          </details>
+        </div>
+
+        <figure class="newsletter-media observe">
+          <img src="assets/img/proffgroup.jpg" alt="Plassholder: magasin og kaffekopp" width="640" height="480" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Navigasjon videre -->
+    <nav class="wrap section fade-in" aria-label="Sidenavigasjon">
+      <ul style="list-style:none;display:flex;gap:.5rem;flex-wrap:wrap;padding:0;margin:0;">
+        <li><a class="btn btn-ghost btn-small" href="#main">Til toppen</a></li>
+        <li><a class="btn btn-ghost btn-small" href="index.html">Til forsiden</a></li>
+        <li><a class="btn btn-ghost btn-small" href="mote.html">Til Mote</a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">The Maven Collective</a>
+        <p>The Maven Collective er destinasjonen for den moderne kvinnen. Vi gir deg nøkkelen til å skinne i mote, karriere, velvære og livsstil. Chic, ambisiøst, kollektivt.</p>
+        <p>Et moderne, chic nettmagasin. Ta kontakt for samarbeid, idéer og medlemskap.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Bunnmeny">
+        <ul class="footer-menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="mote.html">Mote</a></li>
+          <li><a href="beauty.html">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social" aria-label="Sosiale medier">
+        <ul class="social-list">
+          <li>
+            <a class="social-link" href="#" aria-label="Instagram (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 .001 10.001A5 5 0 0 0 12 7zm7-1.5a1.5 1.5 0 1 0 0 3.001 1.5 1.5 0 0 0 0-3zM12 9a3 3 0 1 1-.001 6.001A3 3 0 0 1 12 9z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="TikTok (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M14 3c1 2 2 3 4 3V9c-1 0-3-.6-4-1.6V15a6 6 0 1 1-6-6h1v3h-1a3 3 0 1 0 3 3V3h3z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="X/Twitter (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M3 3h5l4 6 5-6h4l-7 8 7 10h-5l-5-7-6 7H2l8-9L3 3z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="YouTube (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M23 8s0-3-3-3H4C1 5 1 8 1 8v8s0 3 3 3h16c3 0 3-3 3-3V8zM10 9l6 3-6 3V9z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <p class="fineprint">© <span id="year"></span> Magasin. Alle rettigheter forbeholdt.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

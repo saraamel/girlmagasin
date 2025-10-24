@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Magasin – Beauty</title>
+  <meta name="description" content="Beauty: trender innen skincare, haircare, sminke og kosthold. Plassholderinnhold som byttes senere." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Hopp til innhold</a>
+
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <div class="brand">
+        <a class="logo" href="index.html" aria-label="Gå til forsiden">The Maven Collective</a>
+      </div>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <button id="nav-toggle" class="nav-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Åpne meny">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <ul id="primary-menu" class="menu" data-collapsible="true">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="mote.html">Mote</a></li>
+          <li><a href="beauty.html" aria-current="page">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero fade-in" aria-label="Beauty – hovedseksjon">
+      <div class="wrap grid grid-2">
+        <div class="hero-copy">
+          <p class="eyebrow">Beauty</p>
+          <h1>Glød, pleie og presisjon</h1>
+          <p>Ekte skjønnhet starter innenfra. Vi tror på en tilnærming der hud, hår og sminke jobber i perfekt synergi. Finn balansen: Fokuser på dyp pleie for huden din, gi håret glansen det fortjener, og bruk presisjon i sminken. Resultatet? En autentisk, uanstrengt glød som reflekterer din indre styrke.</p>
+          <p>Skjønnhet er holistisk – ditt velvære er ditt beste verktøy.</p>
+          <p class="hero-actions">
+            <a class="btn" href="#skincare">Skincare</a>
+            <a class="btn btn-ghost" href="#makeup">Sminke</a>
+          </p>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/img/sideprofile-scincare-modell.jpg" alt="Plassholder: nærbilde av hud med myk glød" width="960" height="720" />
+          <figcaption class="visually-hidden">Beauty hero-bilde – plassholder.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Brødsmulesti -->
+    <nav class="wrap" aria-label="Brødsmulesti">
+      <ol style="list-style:none;display:flex;gap:.5rem;padding:0;margin:0 0 1rem;">
+        <li><a href="index.html">Forside</a></li>
+        <li aria-hidden="true">/</li>
+        <li><span aria-current="page">Beauty</span></li>
+      </ol>
+    </nav>
+
+    <!-- Skincare -->
+    <section id="skincare" class="section fade-in" aria-labelledby="skin-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="skin-title">Skincare: barriere først</h2>
+          <a class="link" href="#haircare">Gå til Haircare</a>
+        </div>
+
+        <div class="grid grid-3 cards">
+          <article class="card observe" data-article-id="b-001">
+            <a class="card-media" href="#">
+              <img src="assets/img/glowy.jpg" alt="Plassholder: hudpleieprodukter på brett" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Hud</p>
+              <h3><a href="#">MILDE SYRER I MICRODOSER: NÅR MINDRE ER MER</a></h3>
+              <p>Trenden har skiftet fra intense, ukentlige behandlinger til smart, daglig pleie. Hemmeligheten bak en vedvarende glow er nå milde syrer i mikrodoser. Glem alt om rødhet og irritasjon; denne metoden benytter seg av svært lave konsentrasjoner av AHA (som melkesyre) eller PHA-syrer, inkorporert i daglige tonere eller serum. Formålet er ikke å "peele" huden aggressivt, men å levere en kontinuerlig og skånsom eksfoliering. Dette sikrer at døde hudceller fjernes jevnt, uten å kompromittere hudbarrieren, noe som er spesielt viktig for sensitiv hud.</p>
+              <p>Denne teknikken bygger på prinsippet om toleranse. Ved å introdusere syrer gradvis, får huden tid til å tilpasse seg de aktive ingrediensene, noe som minimerer risikoen for inflammasjon. Resultatet er en jevnere hudoverflate, reduserte porer og en lysere, klarere hudtone – alt uten den brente følelsen fra sterkere kurer. Mikrodosering er ultimate beauty hack for deg som ønsker en langsiktig strategi for glød og styrke. Finn din perfekte milde syre og gjør den til din daglige allierte.</p>
+              <div class="meta"><time datetime="2025-03-18">18. mars 2025</time></div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-001" aria-pressed="false">❤ <span class="like-count" data-like-count="b-001">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-001" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-001">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Hva funker for deg?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-002">
+            <a class="card-media" href="#">
+              <img src="assets/img/Sminkebase-modell.jpg" alt="Plassholder: ansiktsmist på steinplate" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Hud</p>
+              <h3><a href="#">FFUKTLAG: MESTRING AV DIN GLOW-STRATEGI</a></h3>
+              <p>Hemmeligheten bak den ultimate, holdbare gløden ligger i kunsten å bygge lagvis hydrering. Den moderne skincare-rutinen handler om å behandle huden i etapper, der hvert produkt forbereder og forsterker effekten av det neste. Start med en fuktighetsgivende toner som balanserer pH og klargjør huden. Dette er ditt primære fuktlager. Deretter kommer essensen: et lett, flytende produkt rikt på fermenter eller hyaluronsyre, designet for å trenge dypt inn og prime cellene. Ved å bygge fuktigheten lagvis, sikrer du at huden holder på vannet mer effektivt gjennom hele dagen, noe som er fundamentet for styrke og elastisitet.</p>
+              <p>Denne progressive metoden maksimerer absorberingen og sikrer at du unngår den tette, "kakete" følelsen som ofte kommer fra å bruke én tung fuktighetskrem. Avslutt rutinen med en nærende krem som fungerer som en forsegler (occlusive). Kremens jobb er å låse inne alle de tidligere lagene og styrke hudbarrieren, slik at du bevarer den fuktige, duggfriske finishen. Resultatet er ikke bare fuktig hud, men en dyp, autentisk glød som ser ut som den kommer innenfra – ditt beste beauty statement denne sesongen.</p>
+              <div class="meta"><time datetime="2025-03-05">5. mars 2025</time></div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-002" aria-pressed="false">❤ <span class="like-count" data-like-count="b-002">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-002" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-002">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Dine fuktfavoritter?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-003">
+            <a class="card-media" href="#">
+              <img src="assets/img/ikkeglowy.jpg" alt="Plassholder: SPF tube på lys bakgrunn" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Hud</p>
+              <h3><a href="#">SPF SOM BASE: DIN DAGLIGE POWER PRIMER</a></h3>
+              <p>Glem synet av en tykk, hvit solkrem. Dagens solbeskyttelse har gjennomgått en total transformasjon og har klatret til toppen av skincare-pyramiden. Vi snakker ikke lenger om SPF kun til stranden, men om solbeskyttelse som din daglige primer. Ved å velge en lett, fuktighetsgivende formel – gjerne med en subtil tint eller lysreflekterende partikler – legger du ikke bare et kritisk beskyttelseslag. Du skaper også en perfekt, glatt base som maksimerer holdbarheten og gløden i sminken din.</p>
+              <p>Dette er den ultimate multitaskeren: Den gir essensielt vern mot UV-stråler, den jevner ut hudtonen, og den sørger for at sminken ligger feilfritt. Å prioritere SPF som ditt aller siste hudpleiesteg før sminke er ikke lenger et valg, det er en forutsetning for å bevare hudens styrke, spenst og ungdommelige glød. Se etter formler beriket med antioksidanter som gir enda et lag med pleie. SPF som base er en vane som gir utbytte for livet.</p>
+              <div class="meta"><time datetime="2025-02-22">22. feb. 2025</time></div>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-003" aria-pressed="false">❤ <span class="like-count" data-like-count="b-003">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-003" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-003">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Mineral eller kjemisk?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Haircare -->
+    <section id="haircare" class="section alt fade-in" aria-labelledby="hair-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="hair-title">Haircare: glans & styrke</h2>
+          <a class="link" href="#makeup">Til sminke</a>
+        </div>
+
+        <div class="grid grid-3 cards">
+          <article class="card observe" data-article-id="b-004">
+            <a class="card-media" href="#">
+              <img src="assets/img/blonde.jpg" alt="Plassholder: hårserum og kam" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Hår</p>
+              <h3><a href="#">Serum før styling - ditt myke skjold</a></h3>
+              <p>Hemmeligheten bak den glansfulle, sunne finishen ligger i forberedelsene. Glem tunge oljer – din nye pre-styling rutine er et lett serum. Det leverer kritisk varmebeskyttelse som et usynlig skjold, samtidig som det glatter ut skjellaget. Resultatet? Håret ditt er beskyttet mot verktøyene, og får en uanstrengt myk finish som fanger lyset.</p>
+              <p>Glans er ikke tilfeldig; det er et power move.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-004" aria-pressed="false">❤ <span class="like-count" data-like-count="b-004">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-004" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-004">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Hvilke produkter liker du?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-005">
+            <a class="card-media" href="#">
+              <img src="assets/img/haircare.jpg" alt="Plassholder: hårbørste og hårklips" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Hår</p>
+              <h3><a href="#">Skånsom børsting: Glansen ligger i teknikken</a></h3>
+              <p>Hemmeligheten bak sunt, langt hår er ikke alltid produktene – ofte er det hvordan du behandler det. Mestre kunsten å børste skånsomt. Start alltid i tuppene og jobb deg oppover for å minimere friksjon og dramatisk redusere brekkasje. Bruk en børste med myke, fleksible pigger.</p>
+              <p>Riktig teknikk er din glow-kode. Resultatet er maksimert glans.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-005" aria-pressed="false">❤ <span class="like-count" data-like-count="b-005">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-005" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-005">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Tips til børste?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-006">
+            <a class="card-media" href="#">
+              <img src="assets/img/sideprofile-scincare-modell.jpg" alt="Plassholder: hårmaske i krukke" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Hår</p>
+              <h3><a href="#">Ukentlig maske: Din reset for håret</a></h3>
+              <p>Gi håret en dypbehandling. En ukentlig maske er ikke luksus, det er essensielt vedlikehold. Gi håret en boost av fukt for mykhet og reparerende proteiner for styrke. Dette er din mikro-rutine for å gjenopprette balanse og sikre at håret tåler styling og hverdagsstress.</p>
+              <p>Tid for dyp pleie.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-006" aria-pressed="false">❤ <span class="like-count" data-like-count="b-006">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-006" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-006">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Protein vs. fukt?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Makeup -->
+    <section id="makeup" class="section fade-in" aria-labelledby="makeup-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="makeup-title">Sminke: presis & lekende</h2>
+          <a class="link" href="#diet">Til kosthold</a>
+        </div>
+
+        <div class="grid grid-3 cards">
+          <article class="card observe" data-article-id="b-007">
+            <a class="card-media" href="#">
+              <img src="assets/img/sminkecloseup.jpg" alt="Plassholder: palett med nøytrale toner" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Sminke</p>
+              <h3><a href="#">Monokromt øyelokk</a></h3>
+              <p>Øyemakeup er nå definert av finesse. Gå for det monokrome – en fargetone som dekker hele lokket. Bruk rene flater i matte nøytraler eller dempede juveltoner, og gi looken et løft med et lett skimmer kun midt på lokket. Resultatet er elegant, uanstrengt og utrolig moderne.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-007" aria-pressed="false">❤ <span class="like-count" data-like-count="b-007">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-007" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-007">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Hvilken palett bruker du?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-008">
+            <a class="card-media" href="#">
+              <img src="assets/img/leppestift.jpg" alt="Plassholder: rød leppestift på marmor" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Sminke</p>
+              <h3><a href="#">Velvet lip</a></h3>
+              <p>Den matte leppen er tilbake, men nå med en mykere, mer luksuriøs følelse. For å mestre den fløyelsmatte finishen, er prep nøkkelen. Eksfolier leppene skånsomt og gi dem en lett base av fukt. Påfør fargen ved å duppe den inn i stedet for å stryke den på.</p>
+              <p>Resultatet? Rik farge med en elegant, myk tekstur.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-008" aria-pressed="false">❤ <span class="like-count" data-like-count="b-008">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-008" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-008">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Favoritt-nyanse?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-009">
+            <a class="card-media" href="#">
+              <img src="assets/img/Sminkebase-modell.jpg" alt="Plassholder: eyeliner og mascara" width="600" height="400" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <p class="eyebrow">Sminke</p>
+              <h3><a href="#">Ultra tynn liner: Presisjon på millimeteren</a></h3>
+              <p>Den dramatiske vingen viker for det diskré, men definerte. Fokuser på ultra tynn liner som ligger tett inntil vippekanten. Dette krever presis applikasjon med en flytende, tynn pensel. Velg en formel med maksimalt hold som varer hele dagen.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-009" aria-pressed="false">❤ <span class="like-count" data-like-count="b-009">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-009" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-009">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Tips for vinger?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kosthold & balanse -->
+    <section id="diet" class="section alt fade-in" aria-labelledby="diet-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="diet-title">Kosthold: glød innenfra</h2>
+          <a class="link" href="#tips">Se tips</a>
+        </div>
+
+        <div class="grid grid-2 feature">
+          <article class="feature-item observe" data-article-id="b-010">
+            <div class="feature-media">
+              <img src="assets/img/trening2.jpg" alt="Plassholder: smoothie bowl og bær" width="720" height="540" loading="lazy" />
+            </div>
+            <div class="feature-body">
+              <p class="eyebrow">Kosthold</p>
+              <h3>Balansert glød - Mat som energikilde</h3>
+              <p>Ekte glød kommer ikke fra en krukke; den er et resultat av indre balanse. Fokuser på enkle vaner: Hydrering er nøkkelen. Prioriter fargerike grønnsaker og sunne fettsyrer for å bygge en sterk hudbarriere. Maten din skal ikke være en komplisert kur, men en kilde til jevn energi og synlig glød i huden.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-010" aria-pressed="false">❤ <span class="like-count" data-like-count="b-010">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-010" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-010">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Dine hverdagsvaner?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <aside class="feature-item observe" aria-labelledby="product-title">
+            <div class="feature-body">
+              <p class="eyebrow" id="product-title">KOSTHOLD: PRODUKTER SOM BOOSTER DIN BALANSE</p>
+              <ul style="margin:0; padding-left:1rem;">
+                <li>Fet fisk: Omega-3 for hjernefunksjon og dyp hudglød. Spis to ganger i uken.</li>
+                <li>Belgfrukter: Fiber og planteprotein gir stabil energi og god fordøyelse. Erstatter kjøtt i måltider.</li>
+                <li>Mørke bladgrønnsaker: Vitaminer og mineraler som støtter energiomsetning og beskytter huden. Legg til i smoothie eller omelett daglig.</li>
+                <li>Fullkorn: Komplekse karbohydrater og fiber sikrer jevnt blodsukker og varig energi. Brukes som base for frokost eller lunsj.</li>
+              </ul>
+              <p class="muted">Nøkkelen til din beste glød og vedvarende energi ligger i tallerkenen din.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tips fra redaksjonen + bruker -->
+    <section id="tips" class="section fade-in" aria-labelledby="tips-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="tips-title">Tips: redaksjon & lesere</h2>
+          <a class="link" href="fellesskap.html">Del flere tips i Fellesskap</a>
+        </div>
+
+        <div class="grid grid-3 cards">
+          <article class="card observe" data-article-id="b-011">
+            <div class="card-body">
+              <p class="eyebrow">Tips</p>
+              <h3>3-min fuktrestart</h3>
+              <p>Åh, jeg sverger til min 3-minutters fuktrestart på travle dager! Hvis jeg bare har et øyeblikk, er det mist $\rightarrow$ krem $\rightarrow$ leppebalm. En rask mist vekker huden, en god krem låser fukten, og leppebalmen er essensielt. Huden ser umiddelbart frisk og balansert ut – prøv det!</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-011" aria-pressed="false">❤ <span class="like-count" data-like-count="b-011">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-011" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-011">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Har du en kjapp rutine?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-012">
+            <div class="card-body">
+              <p class="eyebrow">Tips</p>
+              <h3>Base uten cakey look</h3>
+              <p>Min største hack for feilfri hud? Base uten cakey look! Start med tynn, lagvis påføring av foundation der du trenger det mest – mindre produkt er alltid mer. Press det inn med en fuktig svamp, ikke gni. Avslutt med et lett lag setting-spray. Det smelter alt sammen og gir en naturlig finish som varer.</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-012" aria-pressed="false">❤ <span class="like-count" data-like-count="b-012">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-012" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-012">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Dine base-hemmeligheter?" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+
+          <article class="card observe" data-article-id="b-013">
+            <div class="card-body">
+              <p class="eyebrow">Tips</p>
+              <h3>Glow-friendly kost</h3>
+              <p>For min daglige Glow-Friendly Kost er det tre uunnværlige elementer. Først: Vann – hold deg hydrert, det er fundamentet. For det andre: Frisk frukt – det gir antioksidanter som beskytter. Og til slutt: Gode fettsyrer fra avokado eller nøtter. Denne kombinasjonen er game-changeren for indre balanse og synlig hudglød!</p>
+              <div class="social">
+                <button class="like-btn" type="button" data-like="b-013" aria-pressed="false">❤ <span class="like-count" data-like-count="b-013">0</span></button>
+              </div>
+              <details class="comments">
+                <summary>Kommentarer</summary>
+                <ul class="comment-list" data-comments="b-013" aria-live="polite" aria-relevant="additions"></ul>
+                <form class="comment-form" data-form="b-013">
+                  <label><span class="visually-hidden">Skriv en kommentar</span>
+                    <textarea rows="3" placeholder="Del dine mat-vaner" required></textarea>
+                  </label>
+                  <button class="btn btn-small" type="submit">Publiser</button>
+                </form>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paginering / videre lesning -->
+    <nav class="wrap section fade-in" aria-label="Sidenavigasjon">
+      <ul style="list-style:none;display:flex;gap:.5rem;flex-wrap:wrap;padding:0;margin:0;">
+        <li><a class="btn btn-ghost btn-small" href="#main">Til toppen</a></li>
+        <li><a class="btn btn-ghost btn-small" href="fellesskap.html">Neste: Fellesskap</a></li>
+        <li><a class="btn btn-ghost btn-small" href="mote.html">Til Mote</a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">The Maven Collective</a>
+        <p>Et moderne, chic nettmagasin. Beauty: Skarpe teknikker, ren pleie – din guide til glød som varer.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Bunnmeny">
+        <ul class="footer-menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="mote.html">Mote</a></li>
+          <li><a href="beauty.html" aria-current="page">Beauty</a></li>
+          <li><a href="fellesskap.html">Fellesskap</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social" aria-label="Sosiale medier">
+        <ul class="social-list">
+          <li>
+            <a class="social-link" href="#" aria-label="Instagram (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 .001 10.001A5 5 0 0 0 12 7zm7-1.5a1.5 1.5 0 1 0 0 3.001 1.5 1.5 0 0 0 0-3zM12 9a3 3 0 1 1-.001 6.001A3 3 0 0 1 12 9z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="TikTok (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M14 3c1 2 2 3 4 3V9c-1 0-3-.6-4-1.6V15a6 6 0 1 1-6-6h1v3h-1a3 3 0 1 0 3 3V3h3z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="X/Twitter (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M3 3h5l4 6 5-6h4l-7 8 7 10h-5l-5-7-6 7H2l8-9L3 3z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="#" aria-label="YouTube (åpner i ny fane)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                <path d="M23 8s0-3-3-3H4C1 5 1 8 1 8v8s0 3 3 3h16c3 0 3-3 3-3V8zM10 9l6 3-6 3V9z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <p class="fineprint">© <span id="year"></span> Magasin. Alle rettigheter forbeholdt.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
